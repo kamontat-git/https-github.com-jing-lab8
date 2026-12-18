@@ -1,2 +1,2 @@
-# NAME:กมนทัต ลุงหลู่
+# NAME: Kamontat Lunglu
 # STUDENT ID:690610666
